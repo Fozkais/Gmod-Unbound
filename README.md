@@ -5,7 +5,7 @@
 
 > **Preview.** Tested on very few machines: expect bugs.
 >
-> **VAC:** how VAC treats Unbound is not established but most likely safe.
+> **VAC:** how VAC treats Unbound is not established. Do not use it on protected servers you care about.
 
 ## What it changes
 
@@ -55,7 +55,7 @@ Independent project, not affiliated with Facepunch Studios or Valve.
 
 > **Préversion.** Elle a été testée sur très peu de machines : attendez-vous à des bugs.
 >
-> **VAC :** l'effet d'Unbound sur VAC n'est pas établi.
+> **VAC :** l'effet d'Unbound sur VAC n'est pas établi. Ne l'utilisez pas sur les serveurs protégés auxquels vous tenez.
 
 ### Ce que ça change
 
