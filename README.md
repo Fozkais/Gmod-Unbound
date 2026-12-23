@@ -55,7 +55,7 @@ Independent project, not affiliated with Facepunch Studios or Valve.
 
 > **Préversion.** Elle a été testée sur très peu de machines : attendez-vous à des bugs.
 >
-> **VAC :** l'effet d'Unbound sur VAC n'est pas établi. Ne l'utilisez pas sur les serveurs protégés auxquels vous tenez.
+> **VAC :** l'effet d'Unbound sur VAC n'est pas établi.
 
 ### Ce que ça change
 
