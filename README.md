@@ -5,7 +5,7 @@
 
 > **Preview.** Tested on very few machines: expect bugs.
 >
-> **VAC:** how VAC treats Unbound is not established but is most likely safe.
+> **VAC:** how VAC treats Unbound is not established but most likely safe.
 
 ## What it changes
 
