@@ -5,7 +5,7 @@
 
 > **Preview.** Tested on very few machines: expect bugs.
 >
-> **VAC:** how VAC treats Unbound is not established. Do not use it on protected servers you care about.
+> **VAC:** how VAC treats Unbound is not established but is most likely safe.
 
 ## What it changes
 
